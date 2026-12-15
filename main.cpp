@@ -29,6 +29,18 @@ void count_spaces() {
     (void)spaces;
 }
 
+void is_even() {
+    int n = 256;
+    bool even = (n % 2 == 0);
+    (void)even;
+}
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
 extern "C" int mellow_haven();
 extern "C" void ivory_crescent();
 extern "C" void prime_crescent();
@@ -39,8 +51,11 @@ int main() {
     shift_left();
     count_down();
     count_spaces();
+    is_even();
+    text_length();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
+    return mellow_haven();
     return mellow_haven();
 }
