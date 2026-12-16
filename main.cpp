@@ -41,6 +41,18 @@ void text_length() {
     (void)n;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int mellow_haven();
 extern "C" void ivory_crescent();
 extern "C" void prime_crescent();
@@ -53,9 +65,12 @@ int main() {
     is_even();
     count_spaces();
     text_length();
+    max_of_two();
+    min_of_two();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
+    return mellow_haven();
     return mellow_haven();
     return mellow_haven();
     return mellow_haven();
