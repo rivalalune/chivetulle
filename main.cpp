@@ -20,25 +20,10 @@ void count_down() {
     (void)acc;
 }
 
-void count_spaces() {
-    std::string text = "a b  c   d";
-    int spaces = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        if (text[i] == ' ') spaces += 1;
-    }
-    (void)spaces;
-}
-
 void is_even() {
     int n = 256;
     bool even = (n % 2 == 0);
     (void)even;
-}
-
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
 }
 
 extern "C" int mellow_haven();
@@ -50,12 +35,11 @@ int main() {
     integer_power();
     shift_left();
     count_down();
-    count_spaces();
     is_even();
-    text_length();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
+    return mellow_haven();
     return mellow_haven();
     return mellow_haven();
 }
