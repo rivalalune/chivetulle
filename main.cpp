@@ -35,12 +35,6 @@ void count_spaces() {
     (void)spaces;
 }
 
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 void max_of_two() {
     int a = 33, b = 57;
     int m = (a > b) ? a : b;
@@ -64,12 +58,12 @@ int main() {
     count_down();
     is_even();
     count_spaces();
-    text_length();
     max_of_two();
     min_of_two();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
+    return mellow_haven();
     return mellow_haven();
     return mellow_haven();
     return mellow_haven();
