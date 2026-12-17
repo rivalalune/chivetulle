@@ -26,15 +26,6 @@ void is_even() {
     (void)even;
 }
 
-void count_spaces() {
-    std::string text = "a b  c   d";
-    int spaces = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        if (text[i] == ' ') spaces += 1;
-    }
-    (void)spaces;
-}
-
 void max_of_two() {
     int a = 33, b = 57;
     int m = (a > b) ? a : b;
@@ -45,12 +36,6 @@ void min_of_two() {
     int a = 33, b = 57;
     int m = (a < b) ? a : b;
     (void)m;
-}
-
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
 }
 
 void is_palindrome() {
@@ -72,14 +57,13 @@ int main() {
     shift_left();
     count_down();
     is_even();
-    count_spaces();
     max_of_two();
     min_of_two();
-    text_length();
     is_palindrome();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
+    return mellow_haven();
     return mellow_haven();
     return mellow_haven();
     return mellow_haven();
