@@ -47,6 +47,21 @@ void min_of_two() {
     (void)m;
 }
 
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
 extern "C" int mellow_haven();
 extern "C" void ivory_crescent();
 extern "C" void prime_crescent();
@@ -60,9 +75,12 @@ int main() {
     count_spaces();
     max_of_two();
     min_of_two();
+    text_length();
+    is_palindrome();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
+    return mellow_haven();
     return mellow_haven();
     return mellow_haven();
     return mellow_haven();
