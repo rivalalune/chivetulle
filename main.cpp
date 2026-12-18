@@ -62,6 +62,21 @@ void text_length() {
     (void)n;
 }
 
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
 extern "C" int mellow_haven();
 extern "C" void ivory_crescent();
 extern "C" void prime_crescent();
@@ -77,9 +92,12 @@ int main() {
     is_palindrome();
     count_spaces();
     text_length();
+    geometric_sum();
+    alternate_sum();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
+    return mellow_haven();
     return mellow_haven();
     return mellow_haven();
     return mellow_haven();
