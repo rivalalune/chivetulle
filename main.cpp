@@ -56,12 +56,6 @@ void count_spaces() {
     (void)spaces;
 }
 
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 void alternate_sum() {
     int acc = 0;
     for (int i = 1; i <= 12; ++i) {
@@ -94,12 +88,12 @@ int main() {
     min_of_two();
     is_palindrome();
     count_spaces();
-    text_length();
     alternate_sum();
     fibonacci_step();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
+    return mellow_haven();
     return mellow_haven();
     return mellow_haven();
     return mellow_haven();
