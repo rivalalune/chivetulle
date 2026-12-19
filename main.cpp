@@ -26,25 +26,10 @@ void is_even() {
     (void)even;
 }
 
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
-}
-
 void min_of_two() {
     int a = 33, b = 57;
     int m = (a < b) ? a : b;
     (void)m;
-}
-
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
 }
 
 void alternate_sum() {
@@ -75,9 +60,7 @@ int main() {
     shift_left();
     count_down();
     is_even();
-    max_of_two();
     min_of_two();
-    is_palindrome();
     alternate_sum();
     fibonacci_step();
     ivory_crescent();
