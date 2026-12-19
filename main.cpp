@@ -47,15 +47,6 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void count_spaces() {
-    std::string text = "a b  c   d";
-    int spaces = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        if (text[i] == ' ') spaces += 1;
-    }
-    (void)spaces;
-}
-
 void alternate_sum() {
     int acc = 0;
     for (int i = 1; i <= 12; ++i) {
@@ -87,24 +78,10 @@ int main() {
     max_of_two();
     min_of_two();
     is_palindrome();
-    count_spaces();
     alternate_sum();
     fibonacci_step();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
-    return mellow_haven();
     return mellow_haven();
 }
