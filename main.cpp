@@ -50,6 +50,24 @@ void fibonacci_step() {
     (void)f1;
 }
 
+void compute_cross_product_2d() {
+    long long ax = 3, ay = 4, bx = -2, by = 5;
+    long long cross = ax * by - ay * bx;
+    int orientation = cross > 0 ? 1 : (cross < 0 ? -1 : 0);
+    (void)orientation;
+}
+
+void compute_multiplicative_order() {
+    long long a = 3, m = 7;
+    long long value = 1 % m;
+    int order = 0;
+    for (int k = 1; k <= m; ++k) {
+        value = value * (a % m) % m;
+        if (value == 1) { order = k; break; }
+    }
+    (void)order;
+}
+
 extern "C" int mellow_haven();
 extern "C" void ivory_crescent();
 extern "C" void prime_crescent();
@@ -63,6 +81,8 @@ int main() {
     min_of_two();
     alternate_sum();
     fibonacci_step();
+    compute_cross_product_2d();
+    compute_multiplicative_order();
     ivory_crescent();
     prime_crescent();
     mellow_delta();
